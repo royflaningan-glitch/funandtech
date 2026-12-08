@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    background-color: #121212;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+header {
+    background-color: #242B35;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end; /* Pushes 'About' / 'Home' to the right */
+    align-items: center;
+    gap: 20px; /* Adds space between the links */
+    border-bottom:#303846 solid 1px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+header a:hover {
+    text-decoration: underline; 
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.Title {
+    font-family: "Major Mono Display", monospace;
+    font-size: 3.0rem;
+    font-weight: 400;
+    line-height: 1.0;
+    margin-bottom: 30px;
+    color: #F0F0F0;
+    padding: 5px;
+    text-align: center;
+}
+
+.button{
+    transition: all 0.25s ease;
+    background-color:#121212;
+    border:#2CFF05 solid 1px;
+    margin: 20px auto;
+    width: fit-content;
+    display:block;
+    border-radius: 2px 4px;
+    padding: 12px 24px;
+    text-align: center;
+    text-decoration: none;
+    color:#F0F0F0;
+    box-shadow: inset 0px 0px 20px 0px rgba(44, 255, 5, 0.25), 0px 0px 20px 0px rgba(44, 255, 5, 0);
+}
+
+.button:hover {
+    background-color:#2CFF05;
+    color:#121212;
+    box-shadow: inset 0px 0px 20px 1px rgba(44, 255, 5, 0),0px 0px 20px 1px rgba(44, 255, 5, 1);
+}
